@@ -1,0 +1,197 @@
+/* ─── Custom Styles for Placement Portal ─── */
+
+:root {
+  --primary: #4361ee;
+  --primary-dark: #3a56d4;
+  --secondary: #7209b7;
+  --success: #06d6a0;
+  --danger: #ef476f;
+  --warning: #ffd166;
+  --info: #118ab2;
+  --dark: #073b4c;
+  --light: #f8f9fa;
+  --bg: #f0f2f5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* ─── Navbar ─── */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+/* ─── Cards ─── */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ─── Stat Cards ─── */
+.stat-card {
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: white;
+  text-align: center;
+}
+
+.stat-card .stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.stat-card .stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ─── Auth Pages ─── */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+}
+
+.auth-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.auth-card h2 {
+  color: var(--dark);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+/* ─── Badges ─── */
+.badge-pending {
+  background-color: var(--warning);
+  color: #333;
+}
+
+.badge-approved {
+  background-color: var(--success);
+  color: white;
+}
+
+.badge-rejected, .badge-closed {
+  background-color: var(--danger);
+  color: white;
+}
+
+.badge-applied {
+  background-color: var(--info);
+  color: white;
+}
+
+.badge-interview_scheduled {
+  background-color: #e67e22;
+  color: white;
+}
+
+.badge-shortlisted {
+  background-color: #6c5ce7;
+  color: white;
+}
+
+.badge-selected {
+  background-color: var(--success);
+  color: white;
+}
+
+/* ─── Tables ─── */
+.table {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table thead th {
+  background-color: var(--dark);
+  color: white;
+  border: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* ─── Buttons ─── */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+/* ─── Page Headers ─── */
+.page-header {
+  margin-bottom: 2rem;
+}
+
+.page-header h2 {
+  font-weight: 700;
+  color: var(--dark);
+}
+
+/* ─── Dashboard Welcome ─── */
+.welcome-banner {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  border-radius: 16px;
+  padding: 2rem;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.welcome-banner h2 {
+  font-weight: 700;
+  color: white;
+}
+
+/* ─── Alerts ─── */
+.alert {
+  border-radius: 10px;
+  border: none;
+}
+
+/* ─── Misc ─── */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
